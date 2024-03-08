@@ -1,5 +1,3 @@
-# Common Problems Faced by Hyundai Tucson Owners
-
 ![Common Problems Faced by Hyundai Tucson Owners(service My car)](https://miro.medium.com/v2/resize:fit:828/format:webp/0*QMNNbilKBxBECPXm)
 
 
